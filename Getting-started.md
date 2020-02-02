@@ -1,7 +1,7 @@
 # Welcome to the GuideMe wiki!
 
 ### Install Node
-`$ brew install node` or directly from the [node website](https://nodejs.org/en/download/)
+`$ brew install node` or directly from the [node website](https://nodejs.org/en/download/).
 
 ### Install Expo
 npm install -g expo-cli
