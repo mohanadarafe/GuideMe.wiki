@@ -12,8 +12,7 @@ npm install -g expo-cli
 `$ npm install`  
 `$ expo start`  
 
-The project can be found at [http://localhost:3000](http://localhost:3000)  
-A link to the setup guide can be found here [here](https://expressjs.com/en/starter/generator.html)
+The project can be found at [http://localhost:19002/](http://localhost:19002/)  
 
 ### Running the Project Locally
 `$ cd into/git/repo/`  
