@@ -1,3 +1,4 @@
+# Roles
 ### Team Lead
 * Mohanad Arafe
 ### Tech Lead
@@ -12,3 +13,19 @@
 * Hussain Witwit
 * Jérémie Chouteau
 * Shirwa Warsame
+# Responsibilities 
+### Documentation
+* Badreddine Loulidi
+* Jérémie Chouteau
+* Kenza Boulisfane
+* Shirwa Warsame
+### Software Architecture
+* Hussain Witwit
+* Mohanad Arafe
+### Testing
+* Hussain Witwit
+* Kenza Boulisfane
+### User Interface Design
+* Alain Job Uzamara Uwe
+* Christophe Shaka Bahenduzi
+* Firas Sawan
