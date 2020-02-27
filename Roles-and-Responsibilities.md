@@ -5,10 +5,10 @@
 ### Scrum Master
 * Kenza Boulisfane
 ### Developer 
-Alain Job Uzamara Uwe
-Badreddine Loulidi
-Christophe Shaka Bahenduzi
-Firas Sawan
-Hussain Witwit
-Jérémie Chouteau
-Shirwa Warsame
+* Alain Job Uzamara Uwe
+* Badreddine Loulidi
+* Christophe Shaka Bahenduzi
+* Firas Sawan
+* Hussain Witwit
+* Jérémie Chouteau
+* Shirwa Warsame
