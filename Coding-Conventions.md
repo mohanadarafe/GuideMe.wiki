@@ -33,3 +33,8 @@ We have chosen to use the following basic coding conventions:
 * Folder names should start with a lower case letter.
 * Components should start with an upper case letter.
 * Object and variable declarations should always be in camel case (ex: **camelCase**).
+
+## 3. Commit messages
+
+* Each commit should reference the issue it is solving. The issue number can be added to the commit message.
+
