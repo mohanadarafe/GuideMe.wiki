@@ -1,4 +1,4 @@
-# This guide is intended to help you set up SonarQube on your machine. 
+# This guide is intended to help you set up SonarQube on your machine and Run the Analysis. 
 
 SonarQube collects and analyzes source code, measuring quality and providing reports for your projects. It combines static and dynamic analysis tools and enables quality to be measured continuously over time.  Everything that affects our code base, from minor styling details to critical design errors, is inspected and evaluated by SonarQube, thereby enabling developers to access and track code analysis data ranging from styling errors, potential bugs, and code defects to design inefficiencies, code duplication, lack of test coverage, and excess complexity.
 
@@ -17,9 +17,9 @@ Step 4: In your terminal, navigate to the bin folder of the downloaded SonarQube
         appropriate version of your machine. 
 
 Step 5: Run SonarQube server, for Mac users this step includes running the following command
-                                    ./sonar.sh start
+        ./sonar.sh start
         For Windows Users, this step includes running the command
-                                    start sonar.bat 
+        start sonar.bat 
 
 Step 6: Wait for the command to finish executing then head to your browser and navigate to localhost:9000 
 
