@@ -16,8 +16,10 @@ Step 3: Open a terminal window and double check if you have the latest version o
 Step 4: In your terminal, navigate to the bin folder of the downloaded SonarQube file and then navigate to the      
         appropriate version of your machine. 
 
-Step 5: Run SonarQube server, for Mac users this step includes running the command > ./sonar.sh start
-        For Windows Users, this step includes running the command > start sonar.bat 
+Step 5: Run SonarQube server, for Mac users this step includes running the following command
+                                    ./sonar.sh start
+        For Windows Users, this step includes running the command
+                                    start sonar.bat 
 
 Step 6: Wait for the command to finish executing then head to your browser and navigate to localhost:9000 
 
