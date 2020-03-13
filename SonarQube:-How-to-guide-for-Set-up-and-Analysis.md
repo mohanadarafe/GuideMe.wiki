@@ -19,7 +19,8 @@ Step 4: In your terminal, navigate to the bin folder of the downloaded SonarQube
 Step 5: Run SonarQube server, for Mac users this step includes running the following command
         
                ./sonar.sh start
-        For Windows Users, this step includes running the command
+        
+For Windows Users, this step includes running the command
         
                start sonar.bat 
 
