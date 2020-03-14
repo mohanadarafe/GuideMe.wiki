@@ -12,6 +12,10 @@ Step 3: Open a terminal window and double check if you have the latest version o
       
       Step 3.1: If you find that you do not have the latest version of Java, please update it as it is necessary          
                 for SonarQube to run properly and for the server to have an efficient response time. 
+      Step 3.2: (MAC USERS) ensure that you have docker running in the background and run the following commands
+                 Docker run -d --name sonarqube -p 9000:9000 sonarqube:7.5-community
+                 Followed by:
+                 docker ps (this command helps you check that the server has started) 
 
 Step 4: In your terminal, navigate to the bin folder of the downloaded SonarQube file and then navigate to the      
         appropriate version of your machine. 
